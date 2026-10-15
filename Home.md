@@ -1,0 +1,1 @@
+With the rapid progression in the use of AI to screen CVs and the almost universal use of Linkedin as a candidate reference I want to take back a little control of my professional achievements and information.
